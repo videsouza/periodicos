@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T17:58:48+00:00",
+ "gerado": "2026-12-07T23:00:01+00:00",
  "periodicos": {
   "2237-8723": {
    "nome": "Acervo – Revista do Arquivo Nacional",
@@ -136,7 +136,7 @@
    },
    "total_registros": 271,
    "nome": "Archeion Online",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "2316-7300": {
    "ok": true,
@@ -365,7 +365,7 @@
    },
    "total_registros": 169,
    "nome": "Informação Arquivística",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "2763-9045": {
    "ok": true,
@@ -531,12 +531,12 @@
    },
    "total_registros": 838,
    "nome": "Ágora: Arquivologia em Debate",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "2447-908X": {
-   "nome": "Revista do Arquivo (APESP)",
-   "ok": false,
-   "erro": "oai https://revista.arquivoestado.sp.gov.br/ojs/revista_do_arquivo: falha ao acessar https://revista.arquivoestado.sp.gov.br/ojs/revista_do_arquivo/oai?verb=ListRecords&metadataPrefix=oai_dc: <urlopen error timed out> | html https://revista.arquivoestado.sp.gov.br/ojs/revista_do_arquivo: falha ao acessar https://revista.arquivoestado.sp.gov.br/ojs/revista_do_arquivo/issue/current: <urlopen error timed out> | tempo esgotado",
+   "ok": true,
+   "fonte": "html",
+   "base": "https://revista.arquivoestado.sp.gov.br/ojs/revista_do_arquivo",
    "ultimo": {
     "tipo": "numero",
     "rotulo": "n. 17",
@@ -776,9 +776,9 @@
     ],
     "sig": "|17|16"
    },
-   "coletado": "2026-12-05T18:09:40+00:00",
-   "fonte": "html",
-   "base": "https://revista.arquivoestado.sp.gov.br/ojs/revista_do_arquivo"
+   "total_registros": 16,
+   "nome": "Revista do Arquivo (APESP)",
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "2763-535X": {
    "ok": true,
@@ -1083,7 +1083,7 @@
    },
    "total_registros": 225,
    "nome": "Revista do Arquivo Público do Estado do Espírito Santo",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "2764-7773": {
    "ok": true,
@@ -1138,21 +1138,36 @@
    },
    "total_registros": 128,
    "nome": "Revista Officina",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "1981-1640": {
    "ok": true,
-   "fonte": "html",
+   "fonte": "oai",
    "base": "https://revistas.marilia.unesp.br/index.php/bjis",
    "ultimo": {
     "tipo": "numero",
     "rotulo": "v. 20",
-    "data": "2026",
+    "data": "dez. 2026",
     "itens": [
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17037",
+      "title": [
+       "Visualization and Generation of Bibliographic Data in the BIBFRAME Model: an analysis based on MARVA Editor"
+      ],
+      "author": [
+       {
+        "name": "Victória Marques de Sousa Vasconcelos"
+       },
+       {
+        "name": "Felipe Augusto Arakaki"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026007"
+     },
      {
       "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17241",
       "title": [
-       "Leitura Documentária de Metanarrativas sobre Violência de Gênero e Raça análise do discurso filosófico de Judith Butler e o discurso literário em “Olhos d’água” de Conceição Evaristo"
+       "Documentary Reading of Meta-narratives on Gender and Racial Violence:: an analysis of Judith Butler's philosophical discourse and the literary discourse in Conceição Evaristo's “Olhos D'água”"
       ],
       "author": [
        {
@@ -1164,14 +1179,105 @@
        {
         "name": "Bruna Cupertino de Jesus"
        }
-      ]
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026001"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17409",
+      "title": [
+       "Making Research Data Available in Open Access: perceptions of a sample of Brazilian postgraduate student"
+      ],
+      "author": [
+       {
+        "name": "Nivaldo Calixto Ribeiro"
+       },
+       {
+        "name": "Eduardo César Borges"
+       },
+       {
+        "name": "Fabrício Oliveira Fernandes"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026006"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17579",
+      "title": [
+       "Search and Retrieval in Open Government Data Portals: an analysis in the international context"
+      ],
+      "author": [
+       {
+        "name": "André Luiz Guimarães Amorim"
+       },
+       {
+        "name": "Patrícia Nascimento Silva"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026031"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17686",
+      "title": [
+       "Information Practices in Postgraduate Programs in Information Science: analysis of theses and dissertations"
+      ],
+      "author": [
+       {
+        "name": "Mary Caroline Santos Ribeiro"
+       },
+       {
+        "name": "Lucas Thery Monte Verde Silva Monte Verde Silva"
+       },
+       {
+        "name": "Renata Lira Furtado"
+       },
+       {
+        "name": "Renata Lira Furtado"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026004"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17727",
+      "title": [
+       "Institutional Logics and their Interconnection with Informational Practices and the User's Power of Agency"
+      ],
+      "author": [
+       {
+        "name": "Glauciene Izaltina Tassi"
+       },
+       {
+        "name": "Ilemar Christina Lansoni Wey Berti"
+       },
+       {
+        "name": "João Arlindo dos Santos Neto"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026042"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18152",
+      "title": [
+       "Approaches to Gender Issues in the Health Sciences Descriptors: a study of new terminologies"
+      ],
+      "author": [
+       {
+        "name": "Ana Rafaela Sales de Araújo"
+       },
+       {
+        "name": "Maria Elizabeth Baltar Carneiro de Albuquerque"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026008"
      },
      {
       "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18166",
       "title": [
-       "Bibliotecas Universitárias e Transformação Digital aplicação das ferramentas da Inteligência Artificial na promoção da Ciência Aberta"
+       "University Libraries and Digital Transformation: applying Artificial Intelligence tools to promote Open Science"
       ],
       "author": [
+       {
+        "name": "rosaria Otoni"
+       },
        {
         "name": "Rosaria Ferreira Otoni dos Santos"
        },
@@ -1187,178 +1293,25 @@
        {
         "name": "Elisângela Cristina Aganette"
        }
-      ]
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026002"
      },
      {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18482",
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18229",
       "title": [
-       "Recuperando e Tornando Reusáveis e Interoperáveis Tesauros Brasileiros de Cultura e Ciência em Formato Textual"
+       "Active learning methodologies in higher education: an experience report on the use of crossword puzzles in a Librarianship course"
       ],
       "author": [
        {
-        "name": "Francis Bento Marques"
-       },
-       {
-        "name": "Carlos Henrique Marcondes"
+        "name": "Leandro da Conceição Borges"
        }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17686",
-      "title": [
-       "Práticas Informacionais nos Programas de Pós-Graduação em Ciência da Informação uma análise de teses e dissertações"
       ],
-      "author": [
-       {
-        "name": "Mary Caroline Santos Ribeiro"
-       },
-       {
-        "name": "Lucas Thery Monte Verde Silva"
-       },
-       {
-        "name": "Renata Lira Furtado"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18360",
-      "title": [
-       "Representação da Informação no Âmbito do Saber-Fazer Repentista de Oliveira de Panelas"
-      ],
-      "author": [
-       {
-        "name": "Ronieli Victor da Silva"
-       },
-       {
-        "name": "Maria Elizabeth Baltar Carneiro de Albuquerque"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17409",
-      "title": [
-       "Disponibilização de Dados de Pesquisa em Acesso Aberto percepções de uma amostra de pós-graduandos brasileiros"
-      ],
-      "author": [
-       {
-        "name": "Nivaldo Calixto Ribeiro"
-       },
-       {
-        "name": "Eduardo César Borges"
-       },
-       {
-        "name": "Fabrício Oliveira Fernandes"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17037",
-      "title": [
-       "Visualização e Geração de Dados Bibliográficos no Modelo BIBFRAME uma análise a partir do MARVA Editor"
-      ],
-      "author": [
-       {
-        "name": "Victória Marques de Sousa Vasconcelos"
-       },
-       {
-        "name": "Felipe Augusto Arakaki"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18152",
-      "title": [
-       "Abordagens sobre Questões de Gênero nos Descritores em Ciências da Saúde estudo de novas terminologias"
-      ],
-      "author": [
-       {
-        "name": "Ana Rafaela Sales de Araújo"
-       },
-       {
-        "name": "Maria Elizabeth Baltar Carneiro de Albuquerque"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18491",
-      "title": [
-       "Plano de Gestão de Dados no Open Finance contribuições da Ciência da Informação no contexto corporativo"
-      ],
-      "author": [
-       {
-        "name": "Anderson Rafael Castro Simões"
-       },
-       {
-        "name": "Guilherme Ataide Dias"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18446",
-      "title": [
-       "Cidadania Digital e Mediação Informacional no Uso de Serviços de e-Gov por Pessoas Idosas um estudo no Distrito Federal"
-      ],
-      "author": [
-       {
-        "name": "Ricardo Ajax Dias Kosloski"
-       },
-       {
-        "name": "Leides Barroso de Azevedo Moura"
-       },
-       {
-        "name": "Marília Miranda Forte Gomes"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18264",
-      "title": [
-       "Políticas de Informação em Arquivos no Brasil revisão sistemática da literatura sobre abordagens, metodologias e tendências"
-      ],
-      "author": [
-       {
-        "name": "François Braga de Azevedo Filho"
-       },
-       {
-        "name": "Gustavo Henrique de Araújo Freire"
-       },
-       {
-        "name": "Márcia Maria de Medeiros Travassos Saeger"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18477",
-      "title": [
-       "Transparência Ativa e Dados Governamentais Abertos no Brasil uma avaliação das legislações sobre os Planos de Dados Abertos"
-      ],
-      "author": [
-       {
-        "name": "Luana Carolina de Castro Gil"
-       },
-       {
-        "name": "Paula Regina Dal'Evedove"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18856",
-      "title": [
-       "Aportes Teórico-Metodológicos para Representação de Dados Textuais Gerados em Pesquisas Bibliográficas"
-      ],
-      "author": [
-       {
-        "name": "Laura Rocha Silveira Tavares da Silva"
-       },
-       {
-        "name": "Linair Maria Campos"
-       }
-      ]
+      "DOI": "10.36311/1981-1640.2026.v20.e026025"
      },
      {
       "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18230",
       "title": [
-       "Avaliação da Diluição de Citações entre Preprints e Artigos da Área da Saúde"
+       "Assessment of the Citation Dilution Between Health-Related Preprints and Journal Articles"
       ],
       "author": [
        {
@@ -1370,105 +1323,13 @@
        {
         "name": "Sônia Elisa Caregnato"
        }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18794",
-      "title": [
-       "Mediação Cultural no Ambiente Digital uma análise das mídias sociais de bibliotecas universitárias federais do Nordeste brasileiro"
       ],
-      "author": [
-       {
-        "name": "Rafael Matos Nunes"
-       },
-       {
-        "name": "Ana Claudia Medeiros de Sousa"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18976",
-      "title": [
-       "Gestão de E-mails Institucionais uma revisão integrativa de literatura e proposta de categorias analíticas"
-      ],
-      "author": [
-       {
-        "name": "Luciana Boaventura"
-       },
-       {
-        "name": "Benildes Coura Moreira dos Santos Maculan"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18474",
-      "title": [
-       "Organização da Informação e Análise Documentária aspectos semântico-cognitivos"
-      ],
-      "author": [
-       {
-        "name": "Alexandre Robson Martines"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18977",
-      "title": [
-       "Geopolíticas do Conhecimento rankings universitários e desigualdades geográficas do prestígio científico"
-      ],
-      "author": [
-       {
-        "name": "Raquel Viana"
-       },
-       {
-        "name": "Marília Augusta de Freitas"
-       },
-       {
-        "name": "João de Melo Maricato"
-       },
-       {
-        "name": "Fernando César Lima Leite"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18980",
-      "title": [
-       "Arquivos Públicos e a Mediação em Mídias Sociais o Arquivo Nacional no Instagram"
-      ],
-      "author": [
-       {
-        "name": "Carmem Lúcia Batista"
-       },
-       {
-        "name": "Maria Clara Verissimo"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18405",
-      "title": [
-       "Clubes de Leitura e a Dimensão Estética da Competência em Informação"
-      ],
-      "author": [
-       {
-        "name": "Sueli Alves da Silva"
-       },
-       {
-        "name": "Márcia Cristina Silva Maronesi"
-       },
-       {
-        "name": "Ligia Patrícia Torino"
-       },
-       {
-        "name": "Adriana Rosecler Alcará"
-       }
-      ]
+      "DOI": "10.36311/1981-1640.2026.v20.e026014"
      },
      {
       "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18256",
       "title": [
-       "Integração e Acesso de Dados de Pesquisa e Publicações Científicas"
+       "Integration and Access of Research Data and Scientific Publications"
       ],
       "author": [
        {
@@ -1480,12 +1341,190 @@
        {
         "name": "Cláudio José Silva Ribeiro"
        }
-      ]
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026021"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18264",
+      "title": [
+       "Information Policies in Archives in Brazil: a systematic literature review on approaches, methodologies, and trends"
+      ],
+      "author": [
+       {
+        "name": "François Braga de Azevedo Filho"
+       },
+       {
+        "name": "Gustavo Henrique de Araújo Freire"
+       },
+       {
+        "name": "Márcia Maria de Medeiros Travassos Saeger"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026011"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18360",
+      "title": [
+       "Representation of Information in the Context of the Repentista Know-How of Oliveira de Panelas"
+      ],
+      "author": [
+       {
+        "name": "Ronieli Victor da Silva"
+       },
+       {
+        "name": "Maria Elizabeth Baltar Carneiro de Albuquerque"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026005"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18375",
+      "title": [
+       "Literature and the Identity Formation of Readers"
+      ],
+      "author": [
+       {
+        "name": "Gabriele Soares Barros da Silva"
+       },
+       {
+        "name": "Ana Claudia Medeiros de Sousa"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026034"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18405",
+      "title": [
+       "Reading Clubs and the Aesthetic Dimension of Information Literacy"
+      ],
+      "author": [
+       {
+        "name": "Sueli Silva"
+       },
+       {
+        "name": "Márcia Cristina Silva Maronesi"
+       },
+       {
+        "name": "Ligia Patrícia Torino"
+       },
+       {
+        "name": "Adriana Rosecler Alcará"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026020"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18446",
+      "title": [
+       "Digital Citizenship and Information Mediation in the Use of e-Gov Services by Older Adults: a study in the Federal District"
+      ],
+      "author": [
+       {
+        "name": "Ricardo Ajax Dias Kosloski"
+       },
+       {
+        "name": "Leides Barroso de Azevedo Moura"
+       },
+       {
+        "name": "Marília Miranda Forte Gomes"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026010"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18468",
+      "title": [
+       "Subject Analysis Methodologies: mapping and systematization of approaches"
+      ],
+      "author": [
+       {
+        "name": "Gercina Ângela de Lima"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026026"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18474",
+      "title": [
+       "Organization of information and documentary analysis: semantic-cognitive aspects"
+      ],
+      "author": [
+       {
+        "name": "Alexandre Robson Martines"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026017"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18477",
+      "title": [
+       "Active Transparency and Open Government Data in the Federal Government: a mapping of regulatory frameworks on Open Data Plans"
+      ],
+      "author": [
+       {
+        "name": "Luana Carolina de Castro Gil"
+       },
+       {
+        "name": "Paula Regina Dal'Evedove"
+       },
+       {
+        "name": "Paula Regina Dal'Evedove"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026012"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18482",
+      "title": [
+       "Recovering and Making Reusable and Interoperable Brazilian Thesauri of Culture and Science in Textual Format"
+      ],
+      "author": [
+       {
+        "name": "Francis Bento Marques"
+       },
+       {
+        "name": "Carlos Henrique Marcondes"
+       },
+       {
+        "name": "Carlos Henrique Marcondes"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026003"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18491",
+      "title": [
+       "Data Management Plan in Open Finance: contributions of Information Science in the corporate context"
+      ],
+      "author": [
+       {
+        "name": "Anderson Rafael Castro Simões"
+       },
+       {
+        "name": "Guilherme Dias"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026009"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18736",
+      "title": [
+       "Reliability and Interoperability: Digital Archival Preservation at the confluence of FAIR and FDOs Principles"
+      ],
+      "author": [
+       {
+        "name": "Thiago Felipe Soares da Silva"
+       },
+       {
+        "name": "Daniel Flores"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026047"
      },
      {
       "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18738",
       "title": [
-       "Diferenciação Temática na Pós-Graduação Brasileira em Ciência da Informação análise por grau, instituição e evolução temporal"
+       "Thematic Differentiation in Brazilian Postgraduate Programmes in Information Science: analysis by degree, institution, and temporal evolution"
       ],
       "author": [
        {
@@ -1499,13 +1538,17 @@
        },
        {
         "name": "Gustavo Henrique Silva de Souza"
+       },
+       {
+        "name": "Francis Bento Marques"
        }
-      ]
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026022"
      },
      {
       "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18762",
       "title": [
-       "Contos de Fadas e Textos Factuais intermidialidade e potencial pedagógico no combate à desinformação"
+       "Fairy Tales and Factual Texts: intermediality and pedagogical potencial in combating misinfomation"
       ],
       "author": [
        {
@@ -1514,382 +1557,43 @@
        {
         "name": "Marco Aurélio Reis"
        }
-      ]
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026023"
      },
      {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19030",
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18794",
       "title": [
-       "Transparência, Documentos Arquivísticos e Responsabilidade Social Corporativa reflexões sobre a invisibilidade dos arquivos empresariais no debate arquivístico brasileiro"
+       "Cultural Mediation in the Digital Environment: an analysis of the social media of federal university libraries in Northeast Brazil"
       ],
       "author": [
        {
-        "name": "Alexandre de Souza Costa"
-       },
-       {
-        "name": "Rafaella Pessanha Chamma"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18229",
-      "title": [
-       "Metodologias Ativas no Ensino Superior relato de experiência sobre o uso de palavras cruzadas em uma turma de Biblioteconomia"
-      ],
-      "author": [
-       {
-        "name": "Leandro da Conceição Borges"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18468",
-      "title": [
-       "Metodologias de Análise de Assunto mapeamento e sistematização das abordagens"
-      ],
-      "author": [
-       {
-        "name": "Gercina Ângela de Lima"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18930",
-      "title": [
-       "Systematic Review of Educational Technology Use by Academic Librarians in Higher Education"
-      ],
-      "author": [
-       {
-        "name": "Edmont Pasipamire"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19108",
-      "title": [
-       "Competência em informação, interseccionalidade e justiça informacional tokenismo e desafios para uma agenda emancipatória na Ciência da Informação"
-      ],
-      "author": [
-       {
-        "name": "Guilherme Goulart Righetto"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19220",
-      "title": [
-       "Produção Científica dos Cursos de Licenciatura em Computação no Brasil análise bibliométrica dos trabalhos de conclusão de curso publicados nos repositórios das instituições de educação superior públicas brasileiras – 2015 a 2025"
-      ],
-      "author": [
-       {
-        "name": "Jonathan Rosa Moreira"
-       },
-       {
-        "name": "Jefferson Bruno Pereira Ribeiro"
-       },
-       {
-        "name": "Cláudia Pinheiro Nascimento"
-       },
-       {
-        "name": "Maristela Terto de Holanda"
-       },
-       {
-        "name": "Geilson dos Santos Sá"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19038",
-      "title": [
-       "Representação da informação Musical em Bibliotecas Nacionais sob a Perspectiva do Patrimônio Cultural"
-      ],
-      "author": [
-       {
-        "name": "Camila Monteiro de Barros"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17579",
-      "title": [
-       "Busca e Recuperação em Portais de Dados Governamentais Abertos uma análise no contexto internacional"
-      ],
-      "author": [
-       {
-        "name": "André Luiz Guimarães Amorim"
-       },
-       {
-        "name": "Patrícia Nascimento Silva"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19286",
-      "title": [
-       "Competências Informacionais e Educação Digital na Educação Básica análise do currículo computacional do município de Marília-SP à luz da Ciência da Informação"
-      ],
-      "author": [
-       {
-        "name": "Lucas Pinto Franzo"
-       },
-       {
-        "name": "Cecílio Merlotti Rodas"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19461",
-      "title": [
-       "Gestão de Dados no Contexto dos Objetos Digitais uma revisão sistemática da literatura"
-      ],
-      "author": [
-       {
-        "name": "Marcus da Costa Fernandes"
-       },
-       {
-        "name": "Guilherme Ataíde Dias"
-       },
-       {
-        "name": "Wagner Junqueira de Araújo"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18375",
-      "title": [
-       "A Literatura e a Constituição Identitária de Leitores"
-      ],
-      "author": [
-       {
-        "name": "Gabriele Soares Barros da Silva"
+        "name": "Rafael Matos Nunes"
        },
        {
         "name": "Ana Claudia Medeiros de Sousa"
        }
-      ]
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026015"
      },
      {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19378",
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18856",
       "title": [
-       "Compreendendo o Objeto Digital FAIR uma análise conceitual sobre sua estrutura, função e sentido"
+       "Theoretical and Methodological Contributions to the Representation of Textual Data Generated in Bibliographic Research"
       ],
       "author": [
        {
-        "name": "Lidianne Albernaz"
+        "name": "Laura Rocha Silveira Tavares da Silva"
        },
        {
-        "name": "Bárbara Lúcia Pereira"
-       },
-       {
-        "name": "Luana Farias Sales Marques"
-       },
-       {
-        "name": "Luís Fernando Sayão"
+        "name": "Linair Maria Campos"
        }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19571",
-      "title": [
-       "Revisão por Pares de Data Papers e Dados de Pesquisa análise das políticas editoriais de periódicos científicos"
       ],
-      "author": [
-       {
-        "name": "Crislaine Zurilda Silveira"
-       },
-       {
-        "name": "Thiago Magela Rodrigues Dias"
-       },
-       {
-        "name": "Patricia da Silva Neubert"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19509",
-      "title": [
-       "Encontrabilidade e Continuidade Informacional em Ambientes Digitais Universitários uma análise dos ambientes digitais da Universidade Estadual de Londrina"
-      ],
-      "author": [
-       {
-        "name": "Gustavo Lunardelli Trevisan"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19541",
-      "title": [
-       "Acervos Bibliográficos e Históricos na Sustentação de Fluxos Informacionais e Governança em Instituição Financeira Pública"
-      ],
-      "author": [
-       {
-        "name": "Rogério Zanon da Silveira"
-       },
-       {
-        "name": "Marcelo Calderari Miguel"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19388",
-      "title": [
-       "Evolução e Estrutura da Produção Científica em Inteligência Artificial com Participação de Instituições Africanas (2018–2025) análise bibliométrica de publicações em acesso aberto indexadas na Web of Science e Scopus"
-      ],
-      "author": [
-       {
-        "name": "Arieta Domingas Bartolomeu Filipe"
-       },
-       {
-        "name": "Geraldo Vernijo Deixa"
-       },
-       {
-        "name": "Rosalino Subtil Chicote"
-       },
-       {
-        "name": "Verônica Angélica Freitas de Paula"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19228",
-      "title": [
-       "Efeitos Informacionais das Decisões Classificatórias uma abordagem analítica da integridade da informação na organização do conhecimento"
-      ],
-      "author": [
-       {
-        "name": "Benildes Coura Moreira dos Santos Maculan"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19399",
-      "title": [
-       "A Lei Antiterrorismo e a Evolução Temática da Pesquisa Científica Chinesa sobre Terrorismo"
-      ],
-      "author": [
-       {
-        "name": "Rossana Gleucy de Ávila Chagas e Carvalho"
-       },
-       {
-        "name": "Adilson Luiz Pinto"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/17727",
-      "title": [
-       "Lógicas Institucionais e sua Interrelação com as Práticas Informacionais e o Poder de Agência do Usuário"
-      ],
-      "author": [
-       {
-        "name": "Glauciene Izaltina Tassi"
-       },
-       {
-        "name": "Ilemar Christina Lansoni Wey Berti"
-       },
-       {
-        "name": "João Arlindo dos Santos Neto"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19186",
-      "title": [
-       "Vieses Culturais nos Sistemas de Organização do Conhecimento o caso dos rankings universitários globais"
-      ],
-      "author": [
-       {
-        "name": "José Augusto Chaves Guimaraes"
-       },
-       {
-        "name": "Maria Cristina Piumbato Innocentini Hayashi"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19479",
-      "title": [
-       "Práticas Fotográficas do IHGVV e a Produção de Testemunhos Visuais sobre Vila Velha"
-      ],
-      "author": [
-       {
-        "name": "Rogério Zanon da Silveira"
-       },
-       {
-        "name": "Marcelo Calderari Miguel"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19533",
-      "title": [
-       "Informação, Relevância e Desinformação uma leitura Espinosista"
-      ],
-      "author": [
-       {
-        "name": "Derek Warwick da Silva Tavares"
-       },
-       {
-        "name": "José Mauro Matheus Loureiro"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19596",
-      "title": [
-       "Museus Universitários e Coleções Científicas em Universidades o que estamos gerindo?"
-      ],
-      "author": [
-       {
-        "name": "Emanuela Sousa Ribeiro"
-       },
-       {
-        "name": "Bruno Melo de Araújo"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18736",
-      "title": [
-       "Confiabilidade e Interoperabilidade a Preservação Digital Arquivística na confluência dos Princípios FAIR e FDOs"
-      ],
-      "author": [
-       {
-        "name": "Thiago Felipe Soares da Silva"
-       },
-       {
-        "name": "Daniel Flores"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19103",
-      "title": [
-       "Transformação Digital na Administração Pública Moçambicana perspectiva arquivística sobre o e-SNGD"
-      ],
-      "author": [
-       {
-        "name": "Gildo Carlos Macie"
-       }
-      ]
-     },
-     {
-      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19734",
-      "title": [
-       "Serendipidade como Escolha no Design de Sistemas Informacionais"
-      ],
-      "author": [
-       {
-        "name": "Rodrigo Oliveira"
-       },
-       {
-        "name": "Rafael Port da Rocha"
-       }
-      ]
+      "DOI": "10.36311/1981-1640.2026.v20.e026013"
      },
      {
       "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18862",
       "title": [
-       "Integração entre Grandes Modelos de Linguagem e Grafos de Conhecimento revisão sistemática, síntese qualitativa e direções futuras de pesquisa"
+       "Integration between Large Language Models and Knowledge Graphs: systematic review, qualitative synthesis, and future research directions"
       ],
       "author": [
        {
@@ -1907,14 +1611,417 @@
        {
         "name": "Marcello Peixoto Bax"
        }
-      ]
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026050"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18930",
+      "title": [
+       "Systematic Review of Educational Technology Use by Academic Librarians in Higher Education"
+      ],
+      "author": [
+       {
+        "name": "Edmont Pasipamire"
+       },
+       {
+        "name": "Edmont Pasipamire"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026027"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18976",
+      "title": [
+       "Institutional eMail Management: an integrative literature review and proposal of analytical categories"
+      ],
+      "author": [
+       {
+        "name": "Luciana Boaventura"
+       },
+       {
+        "name": "Benildes Coura Moreira dos Santos Maculan"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026016"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18977",
+      "title": [
+       "Geopolitics of knowledge: university rankings and geographical inequalities in scientific prestige"
+      ],
+      "author": [
+       {
+        "name": "Raquel Viana"
+       },
+       {
+        "name": "Marília Augusta de Freitas"
+       },
+       {
+        "name": "João de Melo Maricato"
+       },
+       {
+        "name": "Fernando César Lima Leite"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026018"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/18980",
+      "title": [
+       "Public Archives and Mediation on Social Media: the National Archives on Instagram"
+      ],
+      "author": [
+       {
+        "name": "Carmem Lúcia Batista"
+       },
+       {
+        "name": "Maria Clara Verissimo"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026019"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19030",
+      "title": [
+       "Transparency, Archival Records, and Corporate Social Responsibility: reflections on the invisibility of business archives in Brazilian archival discourse"
+      ],
+      "author": [
+       {
+        "name": "Alexandre de Souza Costa"
+       },
+       {
+        "name": "Rafaella Pessanha Chamma"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026024"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19038",
+      "title": [
+       "Representation of Music Information in National Libraries in a Cultural Heritage Perspective"
+      ],
+      "author": [
+       {
+        "name": "Camila Monteiro de Barros"
+       },
+       {
+        "name": "Camila Barros"
+       },
+       {
+        "name": "Camila Barros"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026030"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19103",
+      "title": [
+       "Digital Transformation in the Mozambican Public Sector: archival perspective on the e-SNGD"
+      ],
+      "author": [
+       {
+        "name": "Gildo Carlos Macie"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026048"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19108",
+      "title": [
+       "Information literacy, intersectionality and information justice: tokenism and the challenges of an emancipatory agenda in Information Science"
+      ],
+      "author": [
+       {
+        "name": "Guilherme Goulart Righetto"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026028"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19158",
+      "title": [
+       "Festschriften as Documentary Records: dialogues between the Sociology of Science and Information Science"
+      ],
+      "author": [
+       {
+        "name": "Maria Cristina Piumbato Innocentini Hayashi"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026051"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19186",
+      "title": [
+       "Cultural Biases in Knowledge Organization Systems: the case of Global University Rankings"
+      ],
+      "author": [
+       {
+        "name": "José Augusto Chaves Guimarães"
+       },
+       {
+        "name": "Maria Cristina Piumbato Innocentini Hayashi"
+       },
+       {
+        "name": "José Augusto Chaves Guimaraes"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026043"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19220",
+      "title": [
+       "Scientific production in Computer Science Teacher Education programs in Brazil: a bibliometric analysis of undergraduate theses available in repositories of Brazilian public institutions – 2015–2025"
+      ],
+      "author": [
+       {
+        "name": "Jonathan Rosa"
+       },
+       {
+        "name": "Jonathan Rosa Moreira"
+       },
+       {
+        "name": "Jefferson Bruno Pereira Ribeiro"
+       },
+       {
+        "name": "Cláudia Pinheiro Nascimento"
+       },
+       {
+        "name": "Maristela Terto de Holanda"
+       },
+       {
+        "name": "Geilson dos Santos Sá"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026029"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19228",
+      "title": [
+       "Informational Effects of Classificatory Decisions: an analytical approach to information integrity in knowledge organization"
+      ],
+      "author": [
+       {
+        "name": "Benildes Coura Moreira dos Santos Maculan"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026040"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19286",
+      "title": [
+       "Informational Competencies and Digital Education in Basic Education: analysis of the computational curriculum of the municipality of Marília-SP in the light of Information Science"
+      ],
+      "author": [
+       {
+        "name": "Lucas Pinto Franzo"
+       },
+       {
+        "name": "Cecílio Merlotti Rodas"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026032"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19378",
+      "title": [
+       "Understanding The FAIR Digital Object: a conceptual analysis of its structure, function, and meaning"
+      ],
+      "author": [
+       {
+        "name": "Lidianne Albernaz"
+       },
+       {
+        "name": "Bárbara Lúcia Pereira"
+       },
+       {
+        "name": "Luana Farias Sales Marques"
+       },
+       {
+        "name": "Luís Fernando Sayão"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026035"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19388",
+      "title": [
+       "Evolution and Structure of Scientific Output in Artificial Intelligence Involving African Institutions (2018–2025): a bibliometric analysis of open-access publications indexed in Web of Science and Scopus"
+      ],
+      "author": [
+       {
+        "name": "Arieta Domingas Bartolomeu Filipe"
+       },
+       {
+        "name": "Geraldo Vernijo Deixa"
+       },
+       {
+        "name": "Rosalino Subtil Chicote"
+       },
+       {
+        "name": "Verônica Angélica Freitas de Paula"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026039"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19399",
+      "title": [
+       "The Anti-Terrorism Law and the Thematic Evolution of Chinese Scientific Research on Terrorism"
+      ],
+      "author": [
+       {
+        "name": "Rossana Gleucy de Ávila Chagas e Carvalho"
+       },
+       {
+        "name": "Adilson Luiz Pinto"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026041"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19461",
+      "title": [
+       "Data Management in the Context of Digital Objects: a systematic literature review"
+      ],
+      "author": [
+       {
+        "name": "Marcus da Costa Fernandes"
+       },
+       {
+        "name": "Guilherme Ataíde Dias"
+       },
+       {
+        "name": "Wagner Junqueira de Araújo"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026033"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19479",
+      "title": [
+       "IHGVV Photographic Practices and the Production of Visual Testimonies of the City of Vila Velha, Brazil"
+      ],
+      "author": [
+       {
+        "name": "Rogério Zanon da Silveira"
+       },
+       {
+        "name": "Marcelo Calderari miguel"
+       },
+       {
+        "name": "Rogério Zanon da da Silveira"
+       },
+       {
+        "name": "Marcelo Calderari Miguel"
+       },
+       {
+        "name": "Rogério Zanon da Silveira"
+       },
+       {
+        "name": "Marcelo Calderari Miguel"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026044"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19509",
+      "title": [
+       "Information Findability and Informational Continuity in University Digital Environments: an analysis of the digital environments of the State University of Londrina"
+      ],
+      "author": [
+       {
+        "name": "Gustavo Lunardelli Trevisan"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026037"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19533",
+      "title": [
+       "Information, Relevance, and Disinformation: a Spinozist reading"
+      ],
+      "author": [
+       {
+        "name": "Derek Warwick Tavares"
+       },
+       {
+        "name": "Derek Warwick Tavares"
+       },
+       {
+        "name": "José Loureiro"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026045"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19541",
+      "title": [
+       "Bibliographic and Historical Collections in Supporting Information Flows and Governance in a Public Financial Institution"
+      ],
+      "author": [
+       {
+        "name": "Rogério Zanon da Silveira"
+       },
+       {
+        "name": "Marcelo Calderari Miguel"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026038"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19571",
+      "title": [
+       "Peer Review of Data Papers and Research Data: an analysis of scientific journal editorial policies"
+      ],
+      "author": [
+       {
+        "name": "Crislaine Zurilda Silveira"
+       },
+       {
+        "name": "Thiago Magela Rodrigues Dias"
+       },
+       {
+        "name": "Patricia da Silva Neubert"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026036"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19596",
+      "title": [
+       "University Museums and Scientific Collections in Universities: what are we managing?"
+      ],
+      "author": [
+       {
+        "name": "Emanuela Sousa Ribeiro"
+       },
+       {
+        "name": "Bruno Melo de Araújo"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026046"
+     },
+     {
+      "URL": "https://revistas.marilia.unesp.br/index.php/bjis/article/view/19734",
+      "title": [
+       "Serendipity as a Choice in the Design of Information Systems"
+      ],
+      "author": [
+       {
+        "name": "Rodrigo Oliveira"
+       },
+       {
+        "name": "Rafael Port da Rocha"
+       }
+      ],
+      "DOI": "10.36311/1981-1640.2026.v20.e026049"
      }
     ],
-    "sig": "20||50"
+    "sig": "20||51"
    },
-   "total_registros": 50,
+   "total_registros": 553,
    "nome": "Brazilian Journal of Information Science: Research Trends",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "1808-5245": {
    "ok": true,
@@ -1923,7 +2030,7 @@
    "ultimo": {
     "tipo": "numero",
     "rotulo": "v. 33",
-    "data": "nov. 2026",
+    "data": "dez. 2026",
     "itens": [
      {
       "URL": "https://seer.ufrgs.br/index.php/EmQuestao/article/view/150997",
@@ -2061,6 +2168,21 @@
       "DOI": "10.1590/1808-5245.33.153032"
      },
      {
+      "URL": "https://seer.ufrgs.br/index.php/EmQuestao/article/view/153427",
+      "title": [
+       "Narrative asymmetries and symbolic power: the powomen militants in the official records of the dictatorship"
+      ],
+      "author": [
+       {
+        "name": "Tereza Ludimila de Castro Cardoso"
+       },
+       {
+        "name": "Izabel França de Lima"
+       }
+      ],
+      "DOI": "10.1590/1808-5245.33.153427"
+     },
+     {
       "URL": "https://seer.ufrgs.br/index.php/EmQuestao/article/view/158493",
       "title": [
        "Expediente"
@@ -2094,11 +2216,11 @@
       ]
      }
     ],
-    "sig": "33||12"
+    "sig": "33||13"
    },
-   "total_registros": 1273,
+   "total_registros": 1274,
    "nome": "Em Questão",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "1518-2924": {
    "ok": true,
@@ -3168,7 +3290,7 @@
    },
    "total_registros": 1312,
    "nome": "Encontros Bibli",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "2178-2075": {
    "ok": true,
@@ -3562,7 +3684,7 @@
    },
    "total_registros": 481,
    "nome": "InCID: Revista de Ciência da Informação e Documentação",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "1981-8920": {
    "ok": true,
@@ -3932,7 +4054,7 @@
    },
    "total_registros": 1353,
    "nome": "Informação & Informação",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "1981-5344": {
    "ok": true,
@@ -4451,7 +4573,7 @@
    },
    "total_registros": 1675,
    "nome": "Perspectivas em Ciência da Informação",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "1981-0695": {
    "ok": true,
@@ -4518,12 +4640,12 @@
    },
    "total_registros": 3,
    "nome": "Pesquisa Brasileira em Ciência da Informação e Biblioteconomia (PBCIB)",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "1678-765X": {
    "nome": "RDBCI: Revista Digital de Biblioteconomia e Ciência da Informação",
    "ok": false,
-   "erro": "oai https://periodicos.sbu.unicamp.br/ojs/index.php/rdbci: falha ao acessar https://periodicos.sbu.unicamp.br/ojs/index.php/rdbci/oai?verb=ListRecords&metadataPrefix=oai_dc: The read operation timed out | html https://periodicos.sbu.unicamp.br/ojs/index.php/rdbci: nenhum artigo reconhecido na página da edição atual",
+   "erro": "oai https://periodicos.sbu.unicamp.br/ojs/index.php/rdbci: tempo esgotado na coleta OAI-PMH | tempo esgotado",
    "ultimo": {
     "tipo": "numero",
     "rotulo": "v. 25",
@@ -4759,9 +4881,9 @@
    "base": "https://periodicos.sbu.unicamp.br/ojs/index.php/rdbci"
   },
   "1980-6949": {
-   "ok": true,
-   "fonte": "oai",
-   "base": "https://rbbd.febab.org.br/rbbd",
+   "nome": "Revista Brasileira de Biblioteconomia e Documentação (RBBD)",
+   "ok": false,
+   "erro": "oai https://rbbd.febab.org.br/rbbd: falha ao acessar https://rbbd.febab.org.br/rbbd/oai?verb=ListRecords&resumptionToken=55a505491b10ebb4731a8422bd5060fc: HTTP Error 429: Too Many Requests | html https://rbbd.febab.org.br/rbbd: falha ao acessar https://rbbd.febab.org.br/rbbd/issue/current: HTTP Error 429: Too Many Requests",
    "ultimo": {
     "tipo": "numero",
     "rotulo": "v. 22",
@@ -4970,9 +5092,9 @@
     ],
     "sig": "22||12"
    },
-   "total_registros": 1229,
-   "nome": "Revista Brasileira de Biblioteconomia e Documentação (RBBD)",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-06T17:58:48+00:00",
+   "fonte": "oai",
+   "base": "https://rbbd.febab.org.br/rbbd"
   },
   "2675-3073": {
    "nome": "Revista Brasileira de Preservação Digital (RBPD)",
@@ -4988,17 +5110,6 @@
     "rotulo": "Artigos mais recentes",
     "data": "",
     "itens": [
-     {
-      "URL": "https://publicacoes.bad.pt/revistas/index.php/cadernos/article/view/3095",
-      "title": [
-       "A Inteligência Artificial no acesso à informação em documentos manuscritos"
-      ],
-      "author": [
-       {
-        "name": "Ana Margarida Dias da Silva"
-       }
-      ]
-     },
      {
       "URL": "https://publicacoes.bad.pt/revistas/index.php/cadernos/article/view/3092",
       "title": [
@@ -5086,13 +5197,24 @@
         "name": "João Mendes Moreira"
        }
       ]
+     },
+     {
+      "URL": "https://publicacoes.bad.pt/revistas/index.php/cadernos/article/view/3095",
+      "title": [
+       "A Inteligência Artificial no acesso à informação em documentos manuscritos"
+      ],
+      "author": [
+       {
+        "name": "Ana Margarida Dias da Silva"
+       }
+      ]
      }
     ],
-    "sig": "c|https://publicacoes.bad.pt/revistas/index.php/cadernos/article/view/3095"
+    "sig": "c|https://publicacoes.bad.pt/revistas/index.php/cadernos/article/view/3092"
    },
    "total_registros": 6,
    "nome": "Cadernos BAD",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   },
   "2183-6671": {
    "ok": true,
@@ -5378,7 +5500,7 @@
    },
    "total_registros": 646,
    "nome": "Páginas a&b: arquivos e bibliotecas",
-   "coletado": "2026-12-06T17:58:48+00:00"
+   "coletado": "2026-12-07T23:00:01+00:00"
   }
  }
 }
