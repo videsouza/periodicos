@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T19:11:27+00:00",
+ "gerado": "2026-12-22T16:56:46+00:00",
  "periodicos": {
   "2237-8723": {
    "nome": "Acervo – Revista do Arquivo Nacional",
@@ -136,7 +136,7 @@
    },
    "total_registros": 271,
    "nome": "Archeion Online",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "2316-7300": {
    "ok": true,
@@ -365,7 +365,7 @@
    },
    "total_registros": 169,
    "nome": "Informação Arquivística",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "2763-9045": {
    "ok": true,
@@ -560,7 +560,7 @@
    },
    "total_registros": 840,
    "nome": "Ágora: Arquivologia em Debate",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "2447-908X": {
    "ok": true,
@@ -807,7 +807,7 @@
    },
    "total_registros": 16,
    "nome": "Revista do Arquivo (APESP)",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "2763-535X": {
    "ok": true,
@@ -1112,7 +1112,7 @@
    },
    "total_registros": 225,
    "nome": "Revista do Arquivo Público do Estado do Espírito Santo",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "2764-7773": {
    "ok": true,
@@ -1212,7 +1212,7 @@
    },
    "total_registros": 131,
    "nome": "Revista Officina",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "1981-1640": {
    "ok": true,
@@ -2167,12 +2167,12 @@
    },
    "total_registros": 557,
    "nome": "Brazilian Journal of Information Science: Research Trends",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "1808-5245": {
-   "nome": "Em Questão",
-   "ok": false,
-   "erro": "oai https://seer.ufrgs.br/index.php/EmQuestao: falha ao acessar https://seer.ufrgs.br/index.php/EmQuestao/oai?verb=ListRecords&metadataPrefix=oai_dc: <urlopen error [Errno 101] Network is unreachable> | html https://seer.ufrgs.br/index.php/EmQuestao: falha ao acessar https://seer.ufrgs.br/index.php/EmQuestao/issue/current: <urlopen error [Errno 101] Network is unreachable>",
+   "ok": true,
+   "fonte": "oai",
+   "base": "https://seer.ufrgs.br/index.php/EmQuestao",
    "ultimo": {
     "tipo": "numero",
     "rotulo": "v. 33",
@@ -2189,6 +2189,18 @@
        }
       ],
       "DOI": "10.1590/1808-5245.33.150997"
+     },
+     {
+      "URL": "https://seer.ufrgs.br/index.php/EmQuestao/article/view/151556",
+      "title": [
+       "Epistemological Vigilance and Reflexivity in Information Science: A Bourdieusian Perspective"
+      ],
+      "author": [
+       {
+        "name": "Marcílio Bezerra Cruz"
+       }
+      ],
+      "DOI": "10.1590/1808-5245.33.151556"
      },
      {
       "URL": "https://seer.ufrgs.br/index.php/EmQuestao/article/view/151967",
@@ -2383,11 +2395,11 @@
       ]
      }
     ],
-    "sig": "33||14"
+    "sig": "33||15"
    },
-   "coletado": "2026-12-20T15:18:25+00:00",
-   "fonte": "oai",
-   "base": "https://seer.ufrgs.br/index.php/EmQuestao"
+   "total_registros": 1277,
+   "nome": "Em Questão",
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "1518-2924": {
    "ok": true,
@@ -3457,12 +3469,12 @@
    },
    "total_registros": 1312,
    "nome": "Encontros Bibli",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "2178-2075": {
-   "nome": "InCID: Revista de Ciência da Informação e Documentação",
-   "ok": false,
-   "erro": "oai https://revistas.usp.br/incid: falha ao acessar https://revistas.usp.br/incid/oai?verb=ListRecords&metadataPrefix=oai_dc: <urlopen error [Errno 113] No route to host> | html https://revistas.usp.br/incid: falha ao acessar https://revistas.usp.br/incid/issue/current: <urlopen error [Errno 113] No route to host>",
+   "ok": true,
+   "fonte": "oai",
+   "base": "https://revistas.usp.br/incid",
    "ultimo": {
     "tipo": "numero",
     "rotulo": "v. 17",
@@ -3864,9 +3876,9 @@
     ],
     "sig": "17||23"
    },
-   "coletado": "2026-12-20T15:18:25+00:00",
-   "fonte": "oai",
-   "base": "https://revistas.usp.br/incid"
+   "total_registros": 482,
+   "nome": "InCID: Revista de Ciência da Informação e Documentação",
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "1981-8920": {
    "ok": true,
@@ -4236,12 +4248,12 @@
    },
    "total_registros": 1353,
    "nome": "Informação & Informação",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "1981-5344": {
-   "nome": "Perspectivas em Ciência da Informação",
-   "ok": false,
-   "erro": "oai https://periodicos.ufmg.br/index.php/pci: falha ao acessar https://periodicos.ufmg.br/index.php/pci/oai?verb=ListRecords&metadataPrefix=oai_dc: <urlopen error [Errno 101] Network is unreachable> | html https://periodicos.ufmg.br/index.php/pci: falha ao acessar https://periodicos.ufmg.br/index.php/pci/issue/current: <urlopen error [Errno 101] Network is unreachable>",
+   "ok": true,
+   "fonte": "oai",
+   "base": "https://periodicos.ufmg.br/index.php/pci",
    "ultimo": {
     "tipo": "numero",
     "rotulo": "v. 31",
@@ -4753,9 +4765,9 @@
     ],
     "sig": "31||28"
    },
-   "coletado": "2026-12-20T15:18:25+00:00",
-   "fonte": "oai",
-   "base": "https://periodicos.ufmg.br/index.php/pci"
+   "total_registros": 1675,
+   "nome": "Perspectivas em Ciência da Informação",
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "1981-0695": {
    "ok": true,
@@ -4840,7 +4852,7 @@
    },
    "total_registros": 4,
    "nome": "Pesquisa Brasileira em Ciência da Informação e Biblioteconomia (PBCIB)",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "1678-765X": {
    "ok": true,
@@ -5141,7 +5153,7 @@
    },
    "total_registros": 715,
    "nome": "RDBCI: Revista Digital de Biblioteconomia e Ciência da Informação",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "1980-6949": {
    "ok": true,
@@ -5357,7 +5369,7 @@
    },
    "total_registros": 1229,
    "nome": "Revista Brasileira de Biblioteconomia e Documentação (RBBD)",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "2675-3073": {
    "nome": "Revista Brasileira de Preservação Digital (RBPD)",
@@ -5477,7 +5489,7 @@
    },
    "total_registros": 6,
    "nome": "Cadernos BAD",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   },
   "2183-6671": {
    "ok": true,
@@ -5485,11 +5497,11 @@
    "base": "https://ojs.letras.up.pt/index.php/paginasaeb",
    "ultimo": {
     "tipo": "numero",
-    "rotulo": "n. 25",
-    "data": "jul. 2026",
+    "rotulo": "n. 26",
+    "data": "dez. 2026",
     "itens": [
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16645",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/17195",
       "title": [
        "EDITORIAL"
       ],
@@ -5501,7 +5513,7 @@
       "page": "01"
      },
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16646",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/17196",
       "title": [
        "DOCUMENTO COMPLETO"
       ],
@@ -5513,257 +5525,110 @@
       "page": "01"
      },
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16277",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16644",
       "title": [
-       "THE USE OF GENERATIVE ARTIFICIAL INTELLIGENCE IN HEURISTIC USABILITY EVALUATION: capabilities and limitations"
+       "ANALYTICAL SPACE (PSYCHOANALYSIS) AND MUSEUM SPACE (MUSEOLOGY): some notes on possible parallels and ‘dialogues’ between seemingly disparate situations, practices and theories"
       ],
       "author": [
        {
-        "name": "Ranna Redlley Silva Oliveira"
-       },
-       {
-        "name": "Sandra de Albuquerque Siebra"
+        "name": "Vítor Oliveira Jorge"
        }
       ],
       "page": "03"
      },
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16202",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16745",
       "title": [
-       "FROM THE FILE CABINET TO THE ALGORITHM: a socio-technical archaeology of path dependence in bibliometrics"
+       "MÉDICOS-CULTURAL AND MEMORY: an investigation into physicians from Sergipe born in the first half of the 19th century"
       ],
       "author": [
        {
-        "name": "Alexandre Masson Maroldi"
-       }
-      ],
-      "page": "25"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16264",
-      "title": [
-       "INTERVIEWS WITH INFORMATION PROFESSIONALS: : associative memory and career paths"
-      ],
-      "author": [
+        "name": "Salim Silva Souza"
+       },
        {
-        "name": "Luisa Alvim"
+        "name": "Zeny Duarte"
+       },
+       {
+        "name": "Josefa Eliana Souza"
        }
       ],
-      "page": "43"
+      "page": "20"
      },
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16016",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16802",
       "title": [
-       "THE IMPACT OF THE LEGISLATIVE GAP ON THE RECOGNITION OF INFORMATION PROFESSIONALS IN PORTUGAL"
+       "THE INTEGRATION OF SOCIAL WORKERS IN PUBLIC LIBRARIES: benefits, challenges, and social impacts"
       ],
       "author": [
        {
         "name": "Célia Teresa Queimado Generoso"
        }
       ],
-      "page": "60"
+      "page": "42"
      },
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16278",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16737",
       "title": [
-       "INFORMATION MANAGEMENT: research perspectives in public and private sector organizations"
+       "DIGITAL LITERACY PROGRAMMES IN UNIVERSITY LIBRARIES IN PORTUGAL: narrative review in the light of Rafael Capurro's social paradigm of information"
       ],
       "author": [
        {
-        "name": "Sara Luísa de Oliveira Novais Torres"
-       }
-      ],
-      "page": "77"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/15996",
-      "title": [
-       "COLLABORATIVE ORGANIZATION AND REPRESENTATION OF CULTURAL HERITAGE: folksonomic practices in the CrowdHeritage and Mukurtu platforms"
-      ],
-      "author": [
-       {
-        "name": "Raimunda Fernanda dos Santos"
+        "name": "Vera Figueiredo"
        },
        {
-        "name": "Leticya Jamily Sales Batista"
+        "name": "Maria Manuel Lopes de Figueiredo Costa Marques Borges"
        }
       ],
-      "page": "97"
+      "page": "56"
      },
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16204",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16739",
       "title": [
-       "MEMORY AND TOUCH: accessibility in museums for people with visual impairments"
+       "COMMUNITY ARCHIVES MANAGEMENT: contemporary challenges and perspectives for Brazil"
       ],
       "author": [
        {
-        "name": "Igor Mendes da Silva"
-       }
-      ],
-      "page": "112"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16114",
-      "title": [
-       "SCIENTIFIC PRODUCTION ON THE REPRESENTATION OF MUSEOLOGICAL OBJECTS INDEXED IN WEB OF SCIENCE: a bibliometric analysis (2012-2022)"
-      ],
-      "author": [
-       {
-        "name": "Beatriz Tarré Alonso"
+        "name": "Luiz Paulo Siqueira Rangel"
        },
        {
-        "name": "Mirelys Puerta-Díaz"
-       }
-      ],
-      "page": "134"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16274",
-      "title": [
-       "FROM THE PRIVATE SPHERE TO THE PUBLIC DOMAIN: the donation of private collections and their contribution to the preservation of cultural heritage"
-      ],
-      "author": [
-       {
-        "name": "Márcia Pinheiro"
-       }
-      ],
-      "page": "151"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16270",
-      "title": [
-       "DIGITAL PRESERVATION OF FUMCTUR’S HISTORICAL COLLECTION: a report on the project for cleaning, organization, and planning for digitization"
-      ],
-      "author": [
-       {
-        "name": "Glêyse Santos Santana"
+        "name": "Rogério Zanon da Silveira"
        },
        {
-        "name": "Alessandra dos Santos Araújo"
-       },
-       {
-        "name": "Roberta Santos do Nascimento"
+        "name": "Marcelo Calderari Miguel"
        }
       ],
-      "page": "161"
+      "page": "69"
      },
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16004",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16767",
       "title": [
-       "ATOM AND ARCHIVEMATICA: presentation and representation of information at the Marques da Silva Institute Foundation"
+       "CUSTODY AND DISPUTE OVER THE CROWN MANUSCRIPTS: Luís Joaquim dos Santos Marrocos and the House of the Infantado (1817-1821)"
       ],
       "author": [
        {
-        "name": "Maria José Vicentini Jorente"
-       },
-       {
-        "name": "Beatriz de Lima Sabino"
+        "name": "Deborah Magalhães Tavares"
        }
       ],
-      "page": "183"
+      "page": "84"
      },
      {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16076",
+      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/17034",
       "title": [
-       "INFORMATION EDUCATION IN COMMUNITY LIBRARIES: collective memories and disinformation in focus"
+       "REVIEW: SILVA, Ana Margarida Dias da – O Sistema de Informação: Jardim Botânico da Universidade de Coimbra. Lisboa: Edições Colibri, 2025. ISBN 978-989-566-535-8"
       ],
       "author": [
        {
-        "name": "Luis Fernando Massoni"
-       },
-       {
-        "name": "Jussara Borges"
-       },
-       {
-        "name": "Juliane Kaefer"
+        "name": "Fernanda Ribeiro"
        }
       ],
-      "page": "193"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16280",
-      "title": [
-       "THE NATIONAL READING PLAN AND READICIDE IN GENERATIONS Y AND Z: between reading policies and cultural practices"
-      ],
-      "author": [
-       {
-        "name": "Paula Cristina de Sousa Pinto"
-       },
-       {
-        "name": "Maria Beatriz Mrques"
-       }
-      ],
-      "page": "206"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16208",
-      "title": [
-       "IRRATIONALITY IN THE COMMUNICATION DEPARTMENTS OF PROFESSIONAL FOOTBALL CLUBS"
-      ],
-      "author": [
-       {
-        "name": "Joana Barbedo e Silva"
-       }
-      ],
-      "page": "226"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/15994",
-      "title": [
-       "ARCHIVES, SCIENTIFIC INFORMATION AND THE ARCH BASE OF THE ESCOLA NACIONAL DE SAÚDE PÚBLICA SERGIO AROUCA: possible dialogues"
-      ],
-      "author": [
-       {
-        "name": "Ana Carolina dos Santos Garcia"
-       },
-       {
-        "name": "Jeorgina Gentil Rodrigues"
-       }
-      ],
-      "page": "244"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16626",
-      "title": [
-       "REVIEW: Renato de - Acervos presidenciais brasileiros: legislação, preservação e acesso. Be-lo Horizonte: Fino Traço, 2025. ISBN 978-85-8054-765-8."
-      ],
-      "author": [
-       {
-        "name": "Georgete Medleg Rodrigues"
-       }
-      ],
-      "page": "258"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16152",
-      "title": [
-       "REVIEW: IFLA-UNESCO School Library Manifesto, 2025"
-      ],
-      "author": [
-       {
-        "name": "Ana Margarida da Costa"
-       }
-      ],
-      "page": "262"
-     },
-     {
-      "URL": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/16210",
-      "title": [
-       "REVIEW: Information ethics and the reconfiguration of the moral horizon in the digital society: a critical review of The Ethics of Information"
-      ],
-      "author": [
-       {
-        "name": "Raquel L.A. Soares"
-       }
-      ],
-      "page": "267"
+      "page": "93"
      }
     ],
-    "sig": "|25|20"
+    "sig": "|26|9"
    },
-   "total_registros": 646,
+   "total_registros": 655,
    "nome": "Páginas a&b: arquivos e bibliotecas",
-   "coletado": "2026-12-21T19:11:27+00:00"
+   "coletado": "2026-12-22T16:56:46+00:00"
   }
  }
 }
