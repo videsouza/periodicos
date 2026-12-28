@@ -11,7 +11,7 @@ Só usa a biblioteca padrão do Python (3.9+).
 """
 import argparse
 import datetime as dt
-import html as htmllib
+import html
 import json
 import re
 import sys
@@ -28,10 +28,16 @@ NS = {
     "oai_dc": "http://www.openarchives.org/OAI/2.0/oai_dc/",
     "dc": "http://purl.org/dc/elements/1.1/",
 }
-PRAZO_POR_PERIODICO = 240   # segundos; passou disso, desiste deste periódico e segue para o próximo
 MAX_PAGINAS = 80      # teto de páginas OAI por periódico (100 registros por página no OJS)
 PAUSA = 1.0           # segundos entre requisições ao mesmo servidor
 TIMEOUT = 40
+PRAZO_POR_PERIODICO = 240   # segundos; evita que um servidor lento trave a coleta inteira
+_prazo = None               # instante-limite (time.monotonic) do periódico em andamento
+# Idiomas preferidos quando o registro não diz em que idioma o artigo foi escrito.
+PREFERENCIA_IDIOMA = ["pt", "es", "en"]
+LANG3 = {"por": "pt", "eng": "en", "spa": "es", "fra": "fr", "fre": "fr", "deu": "de", "ger": "de",
+         "ita": "it", "cat": "ca", "glg": "gl"}
+XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 MESES = ["jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."]
 
 
@@ -40,7 +46,7 @@ def http_get(url, tentativas=3):
     ultimo = None
     for i in range(tentativas):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", "Accept-Language": "pt-BR,pt;q=0.9,es;q=0.6,en;q=0.4"})
             with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
@@ -51,17 +57,6 @@ def http_get(url, tentativas=3):
             ultimo = e
         time.sleep(PAUSA * (i + 1))
     raise RuntimeError(f"falha ao acessar {url}: {ultimo}")
-
-
-def limpa(s):
-    """Decodifica entidades (&lt;b&gt;, &amp;) e remove tags, repetindo até estabilizar."""
-    t = s or ""
-    for _ in range(4):
-        novo = re.sub(r"</?[A-Za-z][^<>]*>", "", htmllib.unescape(t))
-        if novo == t:
-            break
-        t = novo
-    return re.sub(r"\s+", " ", t).strip()
 
 
 def num(s):
@@ -111,6 +106,49 @@ def nome_autor(s):
     return s
 
 
+# ---------------------------------------------------------------- texto e idioma
+RE_TAG = re.compile(r"</?[a-zA-Z][^<>]*>")
+
+
+def limpa(s):
+    """Decodifica entidades e remove marcação HTML de verdade (preserva 'p < 0,05')."""
+    s = str(s or "")
+    for _ in range(4):                      # há títulos com escape duplo (&amp;lt;b&amp;gt;)
+        novo = RE_TAG.sub("", html.unescape(s))
+        if novo == s:
+            break
+        s = novo
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def lang2(s):
+    """'pt-BR' -> 'pt'; 'por' -> 'pt'; 'eng' -> 'en'."""
+    p = (s or "").strip().lower().replace("_", "-").split("-")[0]
+    return p if len(p) == 2 else LANG3.get(p, p)
+
+
+def escolhe_titulo(pares, idiomas_artigo):
+    """pares = [(idioma, texto)]. Prefere o título no idioma em que o artigo foi escrito;
+    sem essa informação, segue PREFERENCIA_IDIOMA; por fim, o primeiro da lista."""
+    vistos, unicos = set(), []
+    for lg, t in pares:
+        t = limpa(t)
+        if t and t not in vistos:
+            vistos.add(t)
+            unicos.append((lang2(lg), t))
+    if not unicos:
+        return "(sem título)"
+    for alvo in [lang2(x) for x in idiomas_artigo if x]:
+        for lg, t in unicos:
+            if lg and lg == alvo:
+                return t
+    for pref in PREFERENCIA_IDIOMA:
+        for lg, t in unicos:
+            if lg == pref:
+                return t
+    return unicos[0][1]
+
+
 # ---------------------------------------------------------------- OAI-PMH
 def vals(md, tag):
     return [(e.text or "").strip() for e in md.findall(f"dc:{tag}", NS) if (e.text or "").strip()]
@@ -124,9 +162,9 @@ def registro_dc(md):
         url = doi if doi.startswith("http") else "https://doi.org/" + doi
     fontes = vals(md, "source")
     datas = vals(md, "date")
-    titulos = vals(md, "title")
+    pares = [(e.get(XML_LANG) or "", (e.text or "").strip()) for e in md.findall("dc:title", NS)]
     return {
-        "titulo": limpa(titulos[0]) if titulos else "(sem título)",
+        "titulo": escolhe_titulo(pares, vals(md, "language")),
         "autores": [limpa(nome_autor(a)) for a in vals(md, "creator")],
         "url": url,
         "doi": doi.replace("https://doi.org/", "") if doi else "",
@@ -141,8 +179,8 @@ def colhe_oai(base):
     url = raiz_url + urllib.parse.urlencode({"verb": "ListRecords", "metadataPrefix": "oai_dc"})
     registros, paginas = [], 0
     while url and paginas < MAX_PAGINAS:
-        if time.monotonic() > PRAZO[0]:
-            raise RuntimeError("tempo esgotado na coleta OAI-PMH")
+        if _prazo and time.monotonic() > _prazo:
+            raise RuntimeError(f"tempo esgotado ({PRAZO_POR_PERIODICO}s) na página {paginas + 1} do OAI")
         try:
             raiz = ET.fromstring(http_get(url))
         except ET.ParseError:
@@ -303,17 +341,15 @@ def norm_issn(s):
     return t[:4] + "-" + t[4:]
 
 
-PRAZO = [float("inf")]
-
-
 def coleta_periodico(f):
-    PRAZO[0] = time.monotonic() + PRAZO_POR_PERIODICO
+    global _prazo
     erros = []
+    _prazo = time.monotonic() + PRAZO_POR_PERIODICO
     for base in f["bases"]:
         for metodo, fn in (("oai", colhe_oai), ("html", colhe_html)):
-            if time.monotonic() > PRAZO[0]:
-                erros.append("tempo esgotado")
-                return None, erros
+            if time.monotonic() > _prazo:
+                erros.append(f"{metodo} {base}: pulado, prazo de {PRAZO_POR_PERIODICO}s esgotado")
+                continue
             try:
                 regs = fn(base)
                 if not regs:
